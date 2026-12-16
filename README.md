@@ -54,6 +54,7 @@ Bike specific resources.
 - [Redshift: Aero Bars for Road Bikes](https://redshiftsports.com/blogs/redshift-sports/triathlon-101-a-guide-to-aero-bars-for-road-bikes)
 - [TriNewbies: The Complete Guide to Aero Bars for Road Bikes](https://trinewbies.com/the-complete-guide-to-aero-bars-for-road-bikes/)
 - [Global Cycling Network](https://www.youtube.com/@gcn) - YouTube's biggest cycling channel. Bike maintenance videos, tips for improving your cycling, and more.
+- [Gymfuse](https://gymfuse.app) - Desktop app that connects gym bikes, treadmills, and rowers via Bluetooth/ANT+ and auto-syncs sessions to Strava, Garmin Connect, and Apple Health.
 
 ### Bike Fit and Ergonomics
 
