@@ -36,6 +36,7 @@ Training plans and sample workouts for triathletes.
 - [Triathlon Newbies: 18 Week Sprint Distance Intermmediate Training Plan](https://trinewbies.com/18-week-sprint-distance-intermediate/)
 - [Triathlete.com: Break 2:30 at the Olympic Distance](https://www.triathlete.com/training/triathlon-training-plan-break-230-olympic-distance/)
 - [80/20 Endurance: 3 Top Rules of Speed Training Workouts for Triathlon](https://www.8020endurance.com/speed-training-workouts-for-triathlon/)
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) - Free 4/8/12-week plan for triathletes racing HYROX in the off-season; level and training days in, station loads and no-sled substitutes out, no sign-up.
 
 ## Swim
 
